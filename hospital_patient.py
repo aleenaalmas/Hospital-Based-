@@ -7,7 +7,7 @@ Original file is located at
     https://colab.research.google.com/drive/15IPLempEB3ue0ZdCsmqpZsGjrFzHbkc7
 """
 
-0import numpy as np
+import numpy as np
 import pandas as pd
 df= pd.read_csv('/content/hospital_patient_raw.csv')
 print(df.head())
